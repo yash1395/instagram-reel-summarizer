@@ -1,0 +1,8 @@
+{
+  "name": "ReelMind - Instagram Reel Summarizer",
+  "description": "An AI-powered tool that analyzes Instagram Reels to extract summaries, actionable tasks, and key insights using Gemini 3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
